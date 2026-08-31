@@ -195,6 +195,15 @@ brew reinstall openssl
 export LIBRARY_PATH=$LIBRARY_PATH:/usr/local/opt/openssl/lib/
 ```
 
+#### Liking Failed
+If you encounter a "Liking failed" error:
+1. Check your internet connection and retry the action.
+2. If the error persists, restart the program:
+```bash
+pkill nexus
+nexus
+```
+
 ### General Troubleshooting Steps
 1. Check if program is running:
 ```bash
